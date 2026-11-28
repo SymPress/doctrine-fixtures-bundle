@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3 — 2026-11-28
+
+- Update the locked Symfony components to 8.1.12 for the November 25 security advisories.
+
 ## 1.1.2 — 2026-11-23
 
 - Requires `sympress/doctrine-bundle` 1.0.7: purges also keep WordPress tables
